@@ -4,7 +4,7 @@ A modern, responsive calculator built using HTML, CSS and JavaScript, featuring 
 
 ## 🌐 Live Demo
 
-[Click here to use the Modern Calculator](https://amitamitsau4-droid.github.io/modern-calculator/)
+[Click here to use the Modern Calculator](https://github.com/amitamitsau4-droid/modern-calculator..git)
 
 ![Modern Calculator Preview](calculator-preview.png)
 
